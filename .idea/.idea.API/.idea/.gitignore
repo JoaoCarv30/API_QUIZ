@@ -1,0 +1,93 @@
+```gitignore
+# ---- Sistema Operacional ----
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux/macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+.nfs*
+
+# ---- IDEs/Editors ----
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# Rider
+.idea/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ---- .NET / C# ----
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+
+# Backup & reports
+*.log
+*.tlog
+*.tmp
+*.bak
+*.svclog
+*.pidb
+
+# Others
+*.dbmdl
+*.jfm
+*.pdb
+*.opendb
+*.cache
+*.dll
+*.exe
+
+# Test results
+[Tt]est[Rr]esult*/
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+# Entity Framework
+*.mdf
+*.ldf
+Migrations/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ---- Configuração local ----
+# Secretos / ambientes
+*.env
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# ---- Docker ----
+*.pid
+*.seed
+*.tar
+*.bak
+docker-compose.override.yml
+```
